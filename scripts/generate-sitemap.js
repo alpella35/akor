@@ -1,9 +1,8 @@
-/* global process */
 import 'dotenv/config';
 import { writeFile, mkdir } from 'node:fs/promises';
 import { createClient } from '@supabase/supabase-js';
 
-const siteUrl = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://tiniakor.com').replace(/\/$/, '');
+const siteUrl = (process.env.VITE_SITE_URL || process.env.SITE_URL || 'https://akorcenneti.com.tr').replace(/\/$/, '');
 const supabaseUrl = process.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = process.env.VITE_SUPABASE_ANON_KEY;
 
