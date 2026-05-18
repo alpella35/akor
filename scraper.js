@@ -35,7 +35,9 @@ async function scrapeData(url) {
               method: 'JSON-LD'
             };
           }
-        } catch (e) {}
+        } catch {
+          // Ignore malformed JSON-LD blocks and continue with DOM fallback.
+        }
       }
 
       // 2. DOM-Hybrid kontrolü (Senin attığın span karmaşasından veri kurtarma)

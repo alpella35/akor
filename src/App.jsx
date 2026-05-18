@@ -15,8 +15,9 @@ function App() {
         {/* Navbar: Buzlu cam efektiyle arka plana uyum sağlar */}
         <nav className="bg-white/70 backdrop-blur-xl border-b border-blue-100/50 sticky top-0 z-50">
           <div className="max-w-4xl mx-auto px-4 h-16 flex justify-between items-center">
-            <Link to="/" className="text-2xl font-black tracking-tighter hover:text-blue-600 transition-all">
-              {BRAND_NAME}
+            <Link to="/" className="flex items-center gap-3 rounded-2xl pr-3 text-2xl font-black tracking-tighter transition-all hover:text-blue-600" aria-label={`${BRAND_NAME} ana sayfa`}>
+              <img src="/logo.svg" alt="" className="h-10 w-10 rounded-2xl shadow-sm" />
+              <span>{BRAND_NAME}</span>
             </Link>
             <Link to="/artists" className="text-[20px] font-black tracking-[0.3em] text-blue-400/80 hover:text-blue-600 transition-all uppercase">
               Sanatçılar
